@@ -22,6 +22,8 @@ public:
     int getItemCount() const override;
     const char* getItemName(int index) const override;
     int getItemPrice(int index) const override;
-    bool isAvailable(int index) const override; // Requires positive stock.
+	// isAvailable: Requires positive stock. 
+    // Assumes index is valid and if not throws exception.
+    bool isAvailable(int index) const override;
     bool purchase(Visitor& visitor, int index) override;
 };

@@ -19,6 +19,7 @@ public:
     // Food first, then merchandise, including through either parent reference.
     const char* getFacilityType() const override;
     int getItemCount() const override;
+	// getItemName, getItemPrice, isAvailable, purchase: Throws exception for an invalid index.
     const char* getItemName(int index) const override;
     int getItemPrice(int index) const override;
     bool isAvailable(int index) const override;
