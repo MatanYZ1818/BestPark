@@ -7,7 +7,7 @@ private:
     float minHeightCm;
 
 public:
-    AdultRestriction(int minAge, float minHeightCm);
+    AdultRestriction(float minHeightCm);
     float getMinHeightCm() const;
     bool isSatisfiedBy(const Visitor& visitor) const override;
     Type getRestrictionType() const override;
